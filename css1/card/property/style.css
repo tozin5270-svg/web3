@@ -1,0 +1,52 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+.Hero {
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("https://tse2.mm.bing.net/th/id/OIP.HIZu4MEVdWiAKn4_WCHUEQHaEK?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  padding-top: 30vh;
+  background-attachment: fixed;
+}
+.content-section {
+  width: 90%; /* size mobile*/
+  max-width: 550px; /* size screen pc */
+  height: 50%;
+  background-color: rgba(227, 214, 224, 0.563);
+  margin: auto;
+  text-align: center;
+  box-shadow: 5px 5px 15px black;
+}
+.content-section h1,
+p {
+  color: rgb(249, 55, 210);
+  font-weight: bold;
+  padding-top: 5%;
+}
+.content-section button {
+  margin-top: 5%;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background-color: aqua;
+  box-shadow: 4px 5px 15px rgb(79, 12, 194);
+}
+.content-section h1 {
+  box-shadow: 5px 5px 15px rgb(49, 2, 2);
+  text-shadow: 5px 5px 15px rgb(209, 24, 188);
+}
+.content-section p {
+  color: rgb(85, 0, 255);
+  font-family: "Times New Roman", Times, serif;
+}
+.hero-content {
+  width: 100vw;
+  height: 100vh;
+  background-color: aquamarine;
+}

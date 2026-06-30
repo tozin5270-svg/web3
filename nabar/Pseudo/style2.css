@@ -1,0 +1,93 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+.head{
+    width: 100vw;
+    height: 80vh;
+    background-color: aqua;
+    position: relative;
+    & .img{
+        overflow: hidden;
+        border-radius: 20px;
+        position: relative;
+        top: 2vh;
+        left: 20vw;
+        width: 50vw;
+        height: 40vh;
+        background-color: rgb(182, 196, 179);
+        transition: all 0.5s;
+        & .img1{
+            border-radius: 20px;
+            position: absolute;
+            width: 40vw;
+            height: 35vh;
+            top: 2vh;
+            left: 5vw;
+            
+           background-color: antiquewhite;
+            
+        }
+        & .img1:hover{
+            border-radius: 20px;
+            position: absolute;
+            width: 40vw;
+            height: 35vh;
+            top: 2vh;
+            left: 5vw;
+         
+            transform: scale(1.2);
+            transition-duration: 3s;
+            
+        }
+       
+    }
+    & .P{
+        overflow: hidden;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        position: absolute;
+        top: 40vh;
+        left: 20vw;
+        width: 50vw;
+        height: 30vh;
+        background-color: rgb(182, 196, 179);
+        & .hot{
+            margin-top: 10px;
+            margin-left: 6vw;
+            outline: none;
+            border: none;
+            width: 6vw;
+            background-color: red;
+            border-radius: 20px;
+            padding: 0.5vh;
+        }
+        & .nike{
+            margin-left: 6vw;
+            margin-top: 5px;
+        }
+        & .val{
+            font-size: 2.3vh;
+            font-weight: bold;
+            margin-left: 6vw;
+            margin-top: 5px;
+        }
+        & .shop{
+            margin-left: 6vw;
+            width: 38vw;
+            padding: 1vh;
+            border-radius: 2vw;
+            margin-top: 2vh;
+            color: aqua;
+            background-color: rgb(34, 83, 217);
+            
+        }
+        & .shop:active{
+            background-color: rgb(91, 15, 190);
+        }
+    }
+
+}
+

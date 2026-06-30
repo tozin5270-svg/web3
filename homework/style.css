@@ -1,0 +1,84 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+main {
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(120, 90, 131);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bg {
+  background-color: antiquewhite;
+  width: 850px;
+  height: 500px;
+  border-top-left-radius: 150px;
+  border-bottom-right-radius: 150px;
+  box-shadow: 15px 5px 15px yellow;
+  display: flex;
+  & .img {
+    width: 50%;
+    height: 100%;
+    border-top-left-radius: 150px;
+    background-color: rgb(233, 240, 240);
+    & img {
+      border-top-left-radius: 150px;
+      width: 100%;
+      height: 100%;
+    }
+  }
+  & .form {
+    color: aqua;
+    width: 50%;
+    height: 100%;
+    border-bottom-right-radius: 150px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://th.bing.com/th/id/OIP.SuDBzZitMVLY-oWCFBbHXgHaE4?w=257&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3);
+  }
+}
+.I {
+  width: 350px;
+  height: 30px;
+  background-color: rgb(103, 20, 107);
+  box-shadow: 5px 5px 15px blue;
+  border-radius: 50px;
+  margin-top: 10%;
+}
+.Google {
+  background-color: aqua;
+  width: 160px;
+  height: 30px;
+  margin-left: 6%;
+  border-radius: 50px;
+  margin-top: 5%;
+  box-shadow: 5px 5px 15px rgb(255, 0, 195);
+  & .Logo {
+    width: 20px;
+    height: 10px;
+  }
+}
+.Apple {
+  width: 160px;
+  height: 30px;
+  margin-left: 6%;
+  background-color: aqua;
+  border-radius: 50px;
+  box-shadow: 5px 5px 15px rgb(255, 0, 162);
+  & .img1 {
+    width: 20px;
+    height: px;
+  }
+}
+.hr {
+  margin-top: 5%;
+  color: yellow;
+}
+.nabar {
+  background-color: blueviolet;
+  text-align: center;
+  scroll-padding: initial;
+}

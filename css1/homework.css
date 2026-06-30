@@ -1,0 +1,7 @@
+.i {
+  border-top-left-radius: 80px;
+  border-bottom-right-radius: 80px;
+  width: 50%;
+  height: 50%;
+  background-color: aqua;
+}

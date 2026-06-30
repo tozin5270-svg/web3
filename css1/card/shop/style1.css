@@ -1,0 +1,47 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.Header {
+  margin: auto;
+  width: 90%;
+  height: 100px;
+  background-color: rgb(64, 210, 210);
+  text-align: center;
+}
+h1 {
+  text-align: center;
+}
+.head {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  width: 90%;
+  height: 800px;
+  background-color: rgb(121, 188, 165);
+  & .Logo1 {
+    width: 45%;
+    height: 400px;
+    background-color: black;
+    margin-top: 5%;
+    & .image0 {
+      width: 90%;
+      height: 90%;
+      margin: 20px 20px;
+    }
+  }
+  & .Logo2 {
+    width: 45%;
+    height: 400px;
+    background-color: black;
+    margin-top: 5%;
+    margin-left: 5px;
+
+    & .image1 {
+      width: 90%;
+      height: 90%;
+      margin: 20px 20px;
+    }
+  }
+}

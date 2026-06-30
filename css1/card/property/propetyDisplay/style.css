@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.display-block{
+    display: block;
+    max-width: 50vw;
+    height: 20vh;
+    background-color: antiquewhite;
+}
+.display-inline{
+    display: inline;
+   /* don't set width height background  */
+}
+.display-none{
+    
+    width: 20vw;
+    height: 10vh;
+    background-color: antiquewhite;
+}
+.display-none h2{
+    display: none;
+    
+}
+.head{
+    border: solid 5px;
+    display: flex;
+    width: 100%;
+    height: 21vh;
+    background-color: blue;
+}
+.contanner{
+   
+    
+    width: 100%;
+    height: 100vh;
+    background-color: aquamarine;
+    & .H{
+        width: 50%;
+        height: 20vh;
+        background-color: aqua;
+    }
+    & .T{
+        width: 50%;
+        height: 20vh;
+        background-color: black;
+    }
+    & .N{
+        width: 50%;
+        height: 20vh;
+        background-color: antiquewhite;
+    }
+}

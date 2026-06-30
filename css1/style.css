@@ -1,0 +1,18 @@
+/* select by nametage */
+p {
+  color: brown;
+}
+/* select by class */
+.O {
+  color: blueviolet;
+}
+/* select by id */
+#O {
+  color: aquamarine;
+}
+#P {
+  color: rgb(153, 255, 127);
+}
+body {
+  background-color: rgb(220, 211, 235);
+}
